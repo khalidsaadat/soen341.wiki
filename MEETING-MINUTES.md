@@ -13,5 +13,19 @@
 
 **Sprint 1 Excel Sheet:** https://docs.google.com/spreadsheets/d/1W-Vwu8acNQIfLbHaUwlDPs_vttswEiPfjp850s6jMhI/edit#gid=0
 
+## **Meeting 2 - January 28th, 2022 @ 7:00pm 1 hour - Sprint 2**
+
+**Attendees:** Shabia Saeed, Anum Siddiqui, Khalid Sadat, Jiayi Chen, Aminata LO, Pavithra Sivagnanasuntharam, Asha Islam, Zayneb Mehdi.
+
+**Main Purpose:** Voting on templates and deciding the two core features to work on including the task breakdown of every story.
+
+**Meeting Notes:**
+* balanced workload 
+* project visualization
+* creating a story point system in excel sheets
+* assigning group members to story point tasks
+
+**Sprint 2 Excel Sheet:** https://docs.google.com/spreadsheets/d/1W-Vwu8acNQIfLbHaUwlDPs_vttswEiPfjp850s6jMhI/edit#gid=1005545108
+
 
  
