@@ -38,7 +38,7 @@
 * questions and answers to help each other and resolving issues on tasks
 * discussed what tools should be used to speed up our workflow
 
-## **Meeting 4 - February 4th, 2022 @ 6:00pm 1 hour - Sprint 2**
+## **Meeting 4 - February 4th, 2022 @ 7:00pm 1 hour - Sprint 2**
 
 **Attendees:** Shabia Saeed, Anum Siddiqui, Khalid Sadat, Jiayi Chen, Aminata LO, Pavithra Sivagnanasuntharam, Zayneb Mehdi.
 
