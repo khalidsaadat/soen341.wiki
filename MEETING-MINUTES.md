@@ -27,5 +27,26 @@
 
 **Sprint 2 Excel Sheet:** https://docs.google.com/spreadsheets/d/1W-Vwu8acNQIfLbHaUwlDPs_vttswEiPfjp850s6jMhI/edit#gid=1005545108
 
+## **Meeting 3 - February 3rd, 2022 @ 6:00pm 2 hour - Sprint 2**
+
+**Attendees:** Shabia Saeed, Anum Siddiqui, Khalid Sadat, Jiayi Chen, Pavithra Sivagnanasuntharam, Zayneb Mehdi.
+
+**Main Purpose:** Setting up XAMPP and running our front-end template using XAMPP.
+
+**Meeting Notes:** 
+* review login functionality
+* questions and answers to help each other and resolving issues on tasks
+* discussed what tools should be used to speed up our workflow
+
+## **Meeting 4 - February 4th, 2022 @ 6:00pm 1 hour - Sprint 2**
+
+**Attendees:** Shabia Saeed, Anum Siddiqui, Khalid Sadat, Jiayi Chen, Aminata LO, Pavithra Sivagnanasuntharam, Zayneb Mehdi.
+
+**Main Purpose:** Getting familiar with XAMPP and learning PHP.
+
+**Meeting Notes:** 
+* talked about assigned tasks
+* creating database table
+* reorganization of issues in line with the TA's feedback
 
  
