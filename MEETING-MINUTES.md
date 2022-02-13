@@ -49,4 +49,14 @@
 * creating database table
 * reorganization of issues in line with the TA's feedback
 
+## **Meeting 5 - February 12th, 2022 @ 7:00pm 1 hour - Sprint 2**
+
+**Attendees:** Shabia Saeed, Anum Siddiqui, Khalid Sadat.
+
+**Main Purpose:** Redistribution of tasks.
+
+**Meeting Notes:** 
+* talked about assigned tasks
+* Fixed all user stories
+
  
