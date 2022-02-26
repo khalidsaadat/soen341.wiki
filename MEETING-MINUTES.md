@@ -59,4 +59,26 @@
 * talked about assigned tasks
 * Fixed all user stories
 
+## **Meeting 6 - February 19th, 2022 @ 7:00pm 2 hours - Sprint 3**
+
+**Attendees:** Shabia Saeed, Anum Siddiqui, Khalid Sadat.
+
+**Main Purpose:** Dividing 3rd core feature's tasks among each other.
+
+**Meeting Notes:** 
+* discussed about the remaining user stories of the 2nd core feature
+* created issues for epic story 3 (Checking out)
+* closing already done user stories/tasks of sprint 2
+
+## **Meeting 7 - February 24th, 2022 @ 9:00pm 1 hour - Sprint 3**
+
+**Attendees:** Shabia Saeed, Anum Siddiqui, Khalid Sadat.
+
+**Main Purpose:** Brainstorming the additional feature and setting up account page.
+
+**Meeting Notes:** 
+* decided additional feature: Baby registry
+* block-diagram discussion and finalization
+* discussing on how to add product to cart
+
  
