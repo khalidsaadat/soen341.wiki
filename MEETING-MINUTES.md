@@ -79,6 +79,17 @@
 **Meeting Notes:** 
 * decided additional feature: Baby registry
 * block-diagram discussion and finalization
-* discussing on how to add product to cart
+* discussed on how to add product to cart
+
+## **Meeting 8 - February 28th, 2022 @ 7:00pm 1 hour 30 mins - Sprint 3**
+
+**Attendees:** Shabia Saeed, Anum Siddiqui, Khalid Sadat.
+
+**Main Purpose:** Finishing the main user story (add products to cart) and dividing the additional feature tasks among ourselves.
+
+**Meeting Notes:** 
+* created the user stories for the additional feature and assigned story points, risks and priority to each user story
+* discussed the travisCI setup
+* completed adding products to cart user story
 
  
