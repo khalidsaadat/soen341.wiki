@@ -92,4 +92,15 @@
 * discussed the travisCI setup
 * completed adding products to cart user story
 
+## **Meeting 9 - March 13th, 2022 @ 7:00pm 2 hours - Sprint 3**
+
+**Attendees:** Shabia Saeed, Anum Siddiqui, Khalid Sadat.
+
+**Main Purpose:** Finishing the user story (billing details) and discussing the remaining tasks
+
+**Meeting Notes:** 
+* review of block diagram
+* finished the travisCI setup
+* completed billing details user story.
+
  
