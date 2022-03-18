@@ -100,7 +100,18 @@
 
 **Meeting Notes:** 
 * review of block diagram
-* finished the travisCI setup
+* finished the Github action setup
 * completed billing details user story.
 
+## **Meeting 10 - March 17th, 2022 @ 5:00pm 3 hours - Sprint 3**
+
+**Attendees:** Shabia Saeed, Anum Siddiqui, Khalid Sadat.
+
+**Main Purpose:** Wrapping up sprint 3 and making sure all sprint 3 grading evaluation requirements 
+
+**Meeting Notes:** 
+* reviewing pull requests and Resolving merge conflicts 
+* creating issues for sprint 4 user stories, with risks and priority.
+* review of code quality.
+* review of tests.
  
