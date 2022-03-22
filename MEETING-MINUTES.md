@@ -114,4 +114,14 @@
 * creating issues for sprint 4 user stories, with risks and priority.
 * review of code quality.
 * review of tests.
- 
+
+## **Meeting 11 - March 21st, 2022 @ 9:30pm 45 minutes - Sprint 4**
+
+**Attendees:** Shabia Saeed, Anum Siddiqui, Khalid Sadat.
+
+**Main Purpose:** Dividing additional feature tasks among each other and deciding the overall layout of Baby Registry.
+
+**Meeting Notes:** 
+* thoroughly discussed the evaluation scheme of Sprint 4
+* discussion on how we can setup test cases
+* closing already done user stories/tasks of sprint 3 
