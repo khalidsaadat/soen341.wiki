@@ -124,4 +124,6 @@
 **Meeting Notes:** 
 * thoroughly discussed the evaluation scheme of Sprint 4
 * discussion on how we can setup test cases
-* closing already done user stories/tasks of sprint 3 
+* closing already done user stories/tasks of sprint 3
+
+**Sprint 4 Excel Sheet:** https://docs.google.com/spreadsheets/d/13N18xIQcOYKQIe56hllwbRRcaRi3-wWmiyH0QTuQCH8/edit#gid=0
