@@ -127,3 +127,14 @@
 * closing already done user stories/tasks of sprint 3
 
 **Sprint 4 Excel Sheet:** https://docs.google.com/spreadsheets/d/13N18xIQcOYKQIe56hllwbRRcaRi3-wWmiyH0QTuQCH8/edit#gid=0
+
+## **Meeting 12 - March 24th, 2022 @ 8:00 pm 45 minutes - Sprint 4**
+
+**Attendees:** Shabia Saeed, Anum Siddiqui, Khalid Sadat.
+
+**Main Purpose:** Discussing about the group presentation and test cases.
+
+**Meeting Notes:** 
+* deciding the layout for adding products in Baby Registry
+* finalizing the setup of test cases
+* making sure to have more discussions under issues
