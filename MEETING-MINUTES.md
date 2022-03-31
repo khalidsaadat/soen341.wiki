@@ -138,3 +138,25 @@
 * deciding the layout for adding products in Baby Registry
 * finalizing the setup of test cases
 * making sure to have more discussions under issues
+
+## **Meeting 13th - March 27th, 2022 @ 9:00 pm 1 hour - Sprint 4**
+
+**Attendees:** Shabia Saeed, Anum Siddiqui, Khalid Sadat.
+
+**Main Purpose:** Deciding how users can create Baby Registry.
+
+**Meeting Notes:** 
+* discussed about final report and presentation
+* showed how to implement tests for each code
+* making sure to mention the coding style and naming convention
+
+## **Meeting 14th - March 30th, 2022 @ 8:00 pm 1 hour - Sprint 4**
+
+**Attendees:** Shabia Saeed, Anum Siddiqui, Khalid Sadat.
+
+**Main Purpose:** Discussing the first user story of additional feature (Baby Registry).
+
+**Meeting Notes:** 
+* worked on creating the Baby Registry
+* changed few things in layout of Baby Registry
+* checking quality of code (no clear code smells)
