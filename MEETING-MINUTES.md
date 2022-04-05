@@ -160,3 +160,14 @@
 * worked on creating the Baby Registry
 * changed few things in layout of Baby Registry
 * checking quality of code (no clear code smells)
+
+## **Meeting 15th - April 3rd, 2022 @ 10:00 pm 2 hour - Sprint 4**
+
+**Attendees:** Shabia Saeed, Anum Siddiqui, Khalid Sadat.
+
+**Main Purpose:** Finished adding baby products to registry and completed two core user stories.
+
+**Meeting Notes:** 
+* modified 'add to registry' button on product hover (structure)
+* backend to display ONLY babies products
+* completed adding products to specific baby registry
