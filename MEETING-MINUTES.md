@@ -171,3 +171,14 @@
 * modified 'add to registry' button on product hover (structure)
 * backend to display ONLY babies products
 * completed adding products to specific baby registry
+
+## **Meeting 16th - April 7th, 2022 @ 10:00 pm 1 hour - Sprint 4**
+
+**Attendees:** Shabia Saeed, Anum Siddiqui, Khalid Sadat.
+
+**Main Purpose:** Completed all the user stories of additional feature Baby Registry.
+
+**Meeting Notes:** 
+* completed all tasks of Baby Registry
+* making sure everything in the sprint 4 grading evaluation is completed
+* finalized the presentation
